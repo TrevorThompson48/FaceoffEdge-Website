@@ -60,6 +60,7 @@ Anything left out is listed below.
 - `buy/SiteFooter.dc.html`
 - `buy/SiteNav.dc.html`
 - `buy/index.html`
+- `confirmed/index.html`
 - `contact/SiteFooter.dc.html`
 - `contact/SiteNav.dc.html`
 - `contact/index.html`
@@ -72,6 +73,7 @@ Anything left out is listed below.
 - `info/SiteFooter.dc.html`
 - `info/SiteNav.dc.html`
 - `info/index.html`
+- `landing/index.html`
 - `patents/SiteFooter.dc.html`
 - `patents/SiteNav.dc.html`
 - `patents/index.html`

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-<head><script src="./_runtime/open-from-disk.js" data-key="ac50405d-a995-4381-a725-87e3dff008b1"></script>
+<head><script src="./_runtime/open-from-disk.js" data-key="5fc24452-2f13-4089-9b02-2384110f12e3"></script>
 <meta charset="utf-8">
 <title>FaceoffEdge Buy</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -44,13 +44,14 @@
     <div data-r="pad buy-grid" style="position:relative; max-width:1200px; margin:0 auto; padding:0 28px; display:grid; grid-template-columns:minmax(0,0.95fr) minmax(0,1.05fr); gap:64px; align-items:center;">
 
       <div style="position:relative;">
-        <div style="position:absolute; inset:-24px; border-radius:36px; background:linear-gradient(160deg, rgba(59,110,242,0.35), rgba(79,179,138,0.12) 60%, transparent 80%); filter:blur(2px); z-index:0;"></div>
+        
         <sc-if value="{{ isWhite }}" hint-placeholder-val="{{ true }}">
-          <img src="assets/clip-white-v4.png" alt="FaceoffEdge Clip in white" style="position:relative; z-index:1; display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:24px; border:1px solid rgba(120,150,220,0.22); box-shadow:0 60px 100px -40px rgba(0,0,0,0.95);"/>
+          <img src="assets/clip-white-v4.png" alt="FaceoffEdge Clip in white" style="position:relative; z-index:1; display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:24px; border:none; box-shadow:0 60px 100px -40px rgba(0,0,0,0.95);"/>
         </sc-if>
         <sc-if value="{{ isBlack }}" hint-placeholder-val="{{ false }}">
-          <img src="assets/clip-black-v2.jpeg" alt="FaceoffEdge Clip in black" style="position:relative; z-index:1; display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:24px; border:1px solid rgba(120,150,220,0.22); box-shadow:0 60px 100px -40px rgba(0,0,0,0.95);"/>
+          <img src="assets/clip-black-v2.jpeg" alt="FaceoffEdge Clip in black" style="position:relative; z-index:1; display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:24px; border:none; box-shadow:0 60px 100px -40px rgba(0,0,0,0.95);"/>
         </sc-if>
+        <div aria-hidden="true" style="position:absolute; inset:0; z-index:2; border-radius:24px; pointer-events:none; background:radial-gradient(ellipse at center, rgba(5,8,15,0) 50%, rgba(5,8,15,0.65) 100%);"></div>
       </div>
 
       <div style="min-width:0;">
@@ -66,7 +67,8 @@
         <div style="margin-top:36px; display:flex; align-items:flex-end; justify-content:space-between; gap:20px 28px; flex-wrap:wrap;">
           <div>
             <div style="font-size:56px; font-weight:700; letter-spacing:-0.035em; line-height:1;">$99.99</div>
-            <div style="margin-top:8px; font-size:14px; color:#8E97AC;">Tax not included</div>
+            <div style="margin-top:8px; font-size:14px; font-weight:600; color:#C4CBDA;">Free shipping</div>
+            <div style="margin-top:2px; font-size:14px; color:#8E97AC;">Tax not included</div>
           </div>
           <div>
           <div style="font-size:12px; text-transform:uppercase; letter-spacing:0.12em; color:#8E97AC; font-weight:600;">Color</div>
@@ -88,26 +90,6 @@
           Accepts Apple Pay, Google Pay, and all major credit cards.
         </p>
 
-        <div style="display:flex; gap:12px; margin-top:28px; flex-wrap:wrap;">
-          <div style="flex:1; min-width:140px; display:flex; gap:12px; align-items:flex-start; padding:16px; border-radius:16px; background:rgba(255,255,255,0.03); border:1px solid rgba(120,150,220,0.14);">
-            <div style="color:#3B6EF2; flex-shrink:0;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 12h18M3 12l4-4M3 12l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="13" y="4" width="8" height="16" rx="1" stroke="currentColor" stroke-width="1.6"/></svg>
-            </div>
-            <div>
-              <div style="font-size:14px; font-weight:700;">Free shipping</div>
-              <div style="margin-top:4px; font-size:13px; line-height:1.5; color:#8E97AC;">Free shipping.</div>
-            </div>
-          </div>
-          <div style="flex:1; min-width:140px; display:flex; gap:12px; align-items:flex-start; padding:16px; border-radius:16px; background:rgba(255,255,255,0.03); border:1px solid rgba(120,150,220,0.14);">
-            <div style="color:#3B6EF2; flex-shrink:0;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L3 7v6c0 5 4 9 9 10 5-1 9-5 9-10V7l-9-5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 12l3 3 5-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <div>
-              <div style="font-size:14px; font-weight:700;">Secure checkout</div>
-              <div style="margin-top:4px; font-size:13px; line-height:1.5; color:#8E97AC;">Encrypted payment.</div>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
 
@@ -120,7 +102,7 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { color: "white" };
+  state = { color: "black" };
 
   renderVals() {
     const { color } = this.state;
@@ -139,8 +121,8 @@ class Component extends DCLogic {
       isWhite,
       isBlack: !isWhite,
       colorOptions: [
-        opt("white", "White", "#F4F2EE", "rgba(255,255,255,0.4)"),
-        opt("black", "Black", "#0a0a0a", "rgba(255,255,255,0.3)")
+        opt("black", "Black", "#0a0a0a", "rgba(255,255,255,0.3)"),
+        opt("white", "White", "#F4F2EE", "rgba(255,255,255,0.4)")
       ],
       selectedLabel: color === "white" ? "White" : "Black",
       buyHref: links[color]
