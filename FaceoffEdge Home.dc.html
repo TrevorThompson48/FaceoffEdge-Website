@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script src="./_runtime/open-from-disk.js" data-key="5fc24452-2f13-4089-9b02-2384110f12e3"></script>
+<head><script src="./_runtime/open-from-disk.js" data-key="380a1582-9e0d-4b77-8813-047c3b45124c"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FaceoffEdge Home</title>
@@ -16,7 +16,7 @@
   /* One easing for everything: critically damped (no overshoot). Overshoot is reserved for momentum, and nothing here is flicked. */
   :root { --ease:cubic-bezier(.16,1,.3,1); }
   html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
-  html, body { margin:0; padding:0; background:#05080F; color:#F5F7FA; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; text-rendering:optimizeLegibility; font-optical-sizing:auto; -webkit-tap-highlight-color:transparent; }
+  html, body { margin:0; padding:0; background:#000000; color:#F5F7FA; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; text-rendering:optimizeLegibility; font-optical-sizing:auto; -webkit-tap-highlight-color:transparent; }
   * { box-sizing:border-box; }
   a { color:#7FA0FF; text-decoration:none; }
   a:focus-visible, button:focus-visible { outline:2px solid #7FA0FF; outline-offset:3px; }
@@ -79,10 +79,10 @@
   }
 
   /* Floating nav: a translucent layer, content scrolls under it. The divider is a soft scroll-edge fade, shown only once content is underneath. */
-  .fe-nav { position:sticky; top:0; z-index:50; height:3.5rem; -webkit-backdrop-filter:blur(20px) saturate(180%); backdrop-filter:blur(20px) saturate(180%); background:rgba(8,11,20,.62); }
-  .fe-nav::after { content:""; position:absolute; left:0; right:0; top:100%; height:1.5rem; pointer-events:none; background:linear-gradient(180deg, rgba(5,8,15,.6), rgba(5,8,15,0)); opacity:var(--edge,0); transition:opacity .3s ease; }
+  .fe-nav { position:sticky; top:0; z-index:50; height:3.5rem; -webkit-backdrop-filter:blur(20px) saturate(180%); backdrop-filter:blur(20px) saturate(180%); background:rgba(0,0,0,.62); }
+  .fe-nav::after { content:""; position:absolute; left:0; right:0; top:100%; height:1.5rem; pointer-events:none; background:linear-gradient(180deg, rgba(0,0,0,.6), rgba(0,0,0,0)); opacity:var(--edge,0); transition:opacity .3s ease; }
 
-  [data-drawer] { display:flex; flex-direction:column; gap:.25rem; position:fixed; top:0; left:0; bottom:0; z-index:61; width:18.75rem; max-width:82vw; padding:1.75rem .875rem 1.5rem; background:rgba(10,13,24,.80); -webkit-backdrop-filter:blur(30px) saturate(180%); backdrop-filter:blur(30px) saturate(180%); border-right:.5px solid rgba(255,255,255,.12); border-radius:0 1.75rem 1.75rem 0; box-shadow:0 0 5rem rgba(0,0,0,.5); touch-action:pan-y; overscroll-behavior:contain; }
+  [data-drawer] { display:flex; flex-direction:column; gap:.25rem; position:fixed; top:0; left:0; bottom:0; z-index:61; width:18.75rem; max-width:82vw; padding:1.75rem .875rem 1.5rem; background:rgba(10,10,10,.80); -webkit-backdrop-filter:blur(30px) saturate(180%); backdrop-filter:blur(30px) saturate(180%); border-right:.5px solid rgba(255,255,255,.12); border-radius:0 1.75rem 1.75rem 0; box-shadow:0 0 5rem rgba(0,0,0,.5); touch-action:pan-y; overscroll-behavior:contain; }
 
   .fe-glass { background:linear-gradient(160deg, rgba(255,255,255,.14), rgba(255,255,255,.05)); -webkit-backdrop-filter:blur(28px) saturate(170%); backdrop-filter:blur(28px) saturate(170%); border:1px solid rgba(255,255,255,.16); box-shadow:inset 0 1px 0 rgba(255,255,255,.22), 0 1.875rem 3.75rem -1.5rem rgba(0,0,0,.6); animation:fe-material .9s var(--ease) .65s both; }
 
@@ -135,16 +135,16 @@
   }
   /* Reduced transparency: frostier, then solid. */
   @media (prefers-reduced-transparency: reduce) {
-    .fe-nav { background:#0A0E1A; -webkit-backdrop-filter:none; backdrop-filter:none; }
-    [data-drawer] { background:#0A0E18; -webkit-backdrop-filter:none; backdrop-filter:none; }
+    .fe-nav { background:#0A0A0A; -webkit-backdrop-filter:none; backdrop-filter:none; }
+    [data-drawer] { background:#0A0A0A; -webkit-backdrop-filter:none; backdrop-filter:none; }
     .fe-glass { background:#141B2E; -webkit-backdrop-filter:none; backdrop-filter:none; animation:fe-fade .4s ease both; }
-    .fe-ghost { background:#1A2238; -webkit-backdrop-filter:none; backdrop-filter:none; }
+    .fe-ghost { background:#1A1A1A; -webkit-backdrop-filter:none; backdrop-filter:none; }
   }
   /* Increased contrast: near-solid surfaces with a defined border. */
   @media (prefers-contrast: more) {
-    .fe-nav { background:#05080F; border-bottom:1px solid #fff; }
-    [data-drawer] { background:#05080F; border-right:1px solid #fff; }
-    .fe-glass { background:#0B1020; border-color:#fff; }
+    .fe-nav { background:#000000; border-bottom:1px solid #fff; }
+    [data-drawer] { background:#000000; border-right:1px solid #fff; }
+    .fe-glass { background:#111111; border-color:#fff; }
     .fe-ghost { border-color:#fff; }
     .fe-grad { background:none !important; -webkit-text-fill-color:#fff !important; color:#fff !important; }
     .fe-card { box-shadow:0 0 0 1px #1D1D1F; }
@@ -188,7 +188,7 @@
 </script>
 </helmet>
 
-<div style="font-family:-apple-system,BlinkMacSystemFont,system-ui,'Segoe UI',Roboto,'Helvetica Neue',sans-serif; background:#05080F; color:#F5F7FA; overflow-x:clip;">
+<div style="font-family:-apple-system,BlinkMacSystemFont,system-ui,'Segoe UI',Roboto,'Helvetica Neue',sans-serif; background:#000000; color:#F5F7FA; overflow-x:clip;">
 
   <nav class="fe-nav" data-nav data-screen-label="nav">
     <div data-r="pad" style="height:100%; max-width:75rem; margin:0 auto; padding:0 1.75rem; display:flex; align-items:center; gap:1.125rem;">
@@ -226,13 +226,13 @@
     <a class="fe-dl" href="/faq" onClick="{{ closeMenu }}">FAQ</a>
   </aside>
 
-  <section data-screen-label="hero" data-r="hero-sect" style="position:relative; min-height:calc(100vh - 3.5rem); display:flex; align-items:stretch; overflow:hidden; background:#05080F;">
+  <section data-screen-label="hero" data-r="hero-sect" style="position:relative; min-height:calc(100vh - 3.5rem); display:flex; align-items:stretch; overflow:hidden; background:#000000;">
     <div data-par="media" data-r="hero-media" style="position:absolute; inset:0;">
       <img src="assets/hero-sensor-web-v3.png" alt="FaceoffEdge sensor clipped to a shaft on the field" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:100% 18%; transform-origin:100% 18%; animation:fe-zoom 1.4s cubic-bezier(.16,1,.3,1) both;"/>
     </div>
-    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(5,8,15,0.46) 0%, rgba(5,8,15,0.02) 40%, rgba(5,8,15,0.46) 78%, #05080F 100%);"></div>
-    <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(5,8,15,0.62) 0%, rgba(5,8,15,0.08) 56%, rgba(5,8,15,0) 100%);"></div>
-    <div style="position:absolute; left:-15rem; top:-12.5rem; width:47.5rem; height:47.5rem; border-radius:50%; pointer-events:none; background:radial-gradient(circle, rgba(59,110,242,0.10) 0%, rgba(59,110,242,0) 62%); filter:blur(20px);"></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0.46) 0%, rgba(0,0,0,0.02) 40%, rgba(0,0,0,0.46) 78%, #000000 100%);"></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.08) 56%, rgba(0,0,0,0) 100%);"></div>
+    <div style="position:absolute; left:-15rem; top:-12.5rem; width:47.5rem; height:47.5rem; border-radius:50%; pointer-events:none; background:radial-gradient(circle, rgba(59,110,242,0) 0%, rgba(59,110,242,0) 62%); filter:blur(20px);"></div>
 
     <div data-r="pad" style="position:relative; width:100%; max-width:75rem; margin:0 auto; padding:3rem 1.75rem 5rem; display:flex; flex-direction:column;">
       <div class="fe-in" data-r="hero-lockup" style="--d:.05s; display:flex; align-items:center; gap:1.125rem; min-width:0;">
@@ -281,7 +281,7 @@
     </div>
   </section>
 
-  <div class="fe-marquee" data-screen-label="metric-marquee" style="border-top:0.5px solid rgba(255,255,255,0.10); border-bottom:0.5px solid rgba(255,255,255,0.10); background:#070A14; overflow:hidden; padding:1.375rem 0; -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent); mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);">
+  <div class="fe-marquee" data-screen-label="metric-marquee" style="border-top:0.5px solid rgba(255,255,255,0.10); border-bottom:0.5px solid rgba(255,255,255,0.10); background:#050505; overflow:hidden; padding:1.375rem 0; -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent); mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);">
     <div class="fe-marquee-track">
       <div style="display:flex; align-items:center; gap:2.5rem; padding-right:2.5rem; font-size:1rem; font-weight:500; letter-spacing:0; color:#8E97AC; white-space:nowrap;">
         <span>Reaction time</span><span aria-hidden="true" style="width:4px; height:4px; border-radius:50%; background:#7FA0FF;"></span><span>Clamp time</span><span aria-hidden="true" style="width:4px; height:4px; border-radius:50%; background:#7FA0FF;"></span><span>Exit speed</span><span aria-hidden="true" style="width:4px; height:4px; border-radius:50%; background:#7FA0FF;"></span><span>Lean angle</span><span aria-hidden="true" style="width:4px; height:4px; border-radius:50%; background:#7FA0FF;"></span><span>Jumps</span><span aria-hidden="true" style="width:4px; height:4px; border-radius:50%; background:#7FA0FF;"></span><span>Consistency</span><span aria-hidden="true" style="width:4px; height:4px; border-radius:50%; background:#7FA0FF;"></span>
@@ -353,8 +353,8 @@
     </div>
   </section>
 
-  <section data-screen-label="faq" id="faq" data-r="sect" style="background:#05080F; padding:7.5rem 0 7rem; position:relative; overflow:hidden;">
-    <div style="position:absolute; right:-18.75rem; top:-12.5rem; width:47.5rem; height:47.5rem; border-radius:50%; pointer-events:none; background:radial-gradient(circle, rgba(59,110,242,0.16) 0%, rgba(59,110,242,0) 62%); filter:blur(20px);"></div>
+  <section data-screen-label="faq" id="faq" data-r="sect" style="background:#000000; padding:7.5rem 0 7rem; position:relative; overflow:hidden;">
+    <div style="position:absolute; right:-18.75rem; top:-12.5rem; width:47.5rem; height:47.5rem; border-radius:50%; pointer-events:none; background:radial-gradient(circle, rgba(59,110,242,0) 0%, rgba(59,110,242,0) 62%); filter:blur(20px);"></div>
     <div data-r="faq-grid pad" style="position:relative; max-width:75rem; margin:0 auto; padding:0 1.75rem; display:grid; grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr); gap:4.5rem;">
       <div class="rv" data-r="faq-side" style="position:sticky; top:6.5rem; align-self:start;">
         <div style="font-size:1.125rem; font-weight:600; letter-spacing:-.01em; color:#8FAEFF;">Frequently asked</div>
@@ -385,10 +385,10 @@
     </div>
   </section>
 
-  <section data-screen-label="cta" id="download" data-r="sect" style="background:#05080F; padding:1rem 0 7rem;">
+  <section data-screen-label="cta" id="download" data-r="sect" style="background:#000000; padding:1rem 0 7rem;">
     <div data-r="pad" style="max-width:75rem; margin:0 auto; padding:0 1.75rem;">
-      <div class="rv" style="position:relative; overflow:hidden; border-radius:2.5rem; padding:clamp(3.5rem,9vw,7rem) 1.75rem; text-align:center; background:radial-gradient(120% 150% at 50% 0%, rgba(53,102,240,0.38) 0%, rgba(53,102,240,0) 62%), #0B1020; border:0.5px solid rgba(255,255,255,0.10);">
-        <h2 class="fe-grad" style="margin:0 auto; max-width:14ch; font-size:clamp(2.5rem,6.4vw,5.25rem); font-weight:700; line-height:1.0; letter-spacing:-.035em; color:#F5F7FA; background:linear-gradient(180deg,#FFFFFF 30%,#A9B9DC 130%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;">Stop guessing.<br/>Get your edge.</h2>
+      <div class="rv" style="position:relative; overflow:hidden; padding:clamp(2rem,5vw,3.5rem) 0; text-align:center;">
+        <h2 class="fe-grad" style="margin:0 auto; max-width:none; text-wrap:balance; font-size:clamp(2rem,5.4vw,4.25rem); font-weight:700; line-height:1.0; letter-spacing:-.035em; color:#F5F7FA; background:linear-gradient(180deg,#FFFFFF 30%,#A9B9DC 130%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;">Stop guessing. Get your edge.</h2>
         <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:.875rem; margin-top:2.5rem;">
           <a class="fe-btn fe-primary" href="/buy">Buy now</a>
           <a class="fe-btn fe-ghost" href="/sensor">See the sensor</a>
@@ -397,7 +397,7 @@
     </div>
   </section>
 
-  <footer data-screen-label="footer" style="background:#070A14; border-top:0.5px solid rgba(255,255,255,0.08); padding:4.5rem 0 2.25rem; color:#8E97AC;">
+  <footer data-screen-label="footer" style="background:#050505; border-top:0.5px solid rgba(255,255,255,0.08); padding:4.5rem 0 2.25rem; color:#8E97AC;">
     <div data-r="pad" style="max-width:75rem; margin:0 auto; padding:0 1.75rem;">
       <div data-r="footer-grid" style="display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; gap:3rem; margin-bottom:3.5rem;">
         <div>

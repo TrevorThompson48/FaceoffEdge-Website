@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html>
-<head><script src="./_runtime/open-from-disk.js" data-key="5fc24452-2f13-4089-9b02-2384110f12e3"></script>
+<head><script src="./_runtime/open-from-disk.js" data-key="380a1582-9e0d-4b77-8813-047c3b45124c"></script>
 <meta charset="utf-8">
 <title>FaceoffEdge Sensor</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Archivo+Black&display=swap" rel="stylesheet"/>
 <style>
-  html, body { margin:0; padding:0; background:#05080F; color:#F2F4F8; -webkit-font-smoothing:antialiased; }
+  html, body { margin:0; padding:0; background:#000000; color:#F2F4F8; -webkit-font-smoothing:antialiased; }
   * { box-sizing:border-box; }
   a { color:#3B6EF2; text-decoration:none; }
   a:hover { color:#7FA0FF; }
@@ -29,8 +29,8 @@
   }
   @media (max-width: 720px) {
     [data-r~="hw-eyebrow"] { display:none !important; }
-    [data-r~="top-shade"] { background:linear-gradient(180deg, rgba(5,8,15,0.10) 0%, rgba(5,8,15,0) 30%, rgba(5,8,15,0.20) 78%, #05080F 100%) !important; }
-    [data-r~="left-shade"] { background:linear-gradient(180deg, rgba(5,8,15,0) 0%, rgba(5,8,15,0) 40%, rgba(5,8,15,0.4) 100%) !important; }
+    [data-r~="top-shade"] { background:linear-gradient(180deg, rgba(0,0,0,0.10) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0.20) 78%, #000000 100%) !important; }
+    [data-r~="left-shade"] { background:linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.4) 100%) !important; }
     [data-r~="hero-img"] { height:74% !important; bottom:auto !important; object-position:50% 50% !important; -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%); mask-image:linear-gradient(180deg,#000 80%,transparent 100%); }
     [data-r~="mob-shade"] { display:block !important; }
     [data-r~="pad"] { padding-left:20px !important; padding-right:20px !important; }
@@ -40,20 +40,20 @@
 <link rel="stylesheet" href="fe-v2.css"/>
 </helmet>
 
-<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',system-ui,'Helvetica Neue',sans-serif; background:#05080F; color:#F2F4F8; overflow-x:clip;">
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',system-ui,'Helvetica Neue',sans-serif; background:#000000; color:#F2F4F8; overflow-x:clip;">
 
   <dc-import name="SiteNav" active="sensor" hint-size="100%,56px"></dc-import>
 
-  <section data-screen-label="sensor-hero" style="position:relative; min-height:104vh; display:flex; align-items:flex-end; overflow:hidden; background:#05080F;">
+  <section data-screen-label="sensor-hero" style="position:relative; min-height:104vh; display:flex; align-items:flex-end; overflow:hidden; background:#000000;">
     <img data-r="hero-img" src="assets/sensor-hero-turf.jpeg" alt="FaceoffEdge Clip mounted on turf" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:55% 55%; opacity:0; animation:heroFade 1.4s cubic-bezier(0.22,1,0.36,1) 0.1s forwards;"/>
-    <div data-r="top-shade" style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(5,8,15,0.28) 0%, rgba(5,8,15,0) 42%, rgba(5,8,15,0.20) 78%, #05080F 100%);"></div>
-    <div data-r="left-shade" style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(5,8,15,0.54) 0%, rgba(5,8,15,0.12) 46%, rgba(5,8,15,0) 100%);"></div>
-    <div style="position:absolute; left:0; right:0; bottom:0; height:22%; background:linear-gradient(180deg, rgba(5,8,15,0) 0%, rgba(5,8,15,0.05) 70%, #05080F 100%);"></div>
-    <div style="position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 60% 42% at 22% 80%, rgba(5,8,15,0.78) 0%, rgba(5,8,15,0.5) 45%, rgba(5,8,15,0) 100%);"></div>
-    <div data-r="mob-shade" style="display:none; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 65% 18% at 25% 52%, rgba(5,8,15,0.7) 0%, rgba(5,8,15,0.4) 50%, rgba(5,8,15,0) 100%), radial-gradient(ellipse 70% 38% at 85% 72%, rgba(5,8,15,0.7) 0%, rgba(5,8,15,0.4) 50%, rgba(5,8,15,0) 100%);"></div>
+    <div data-r="top-shade" style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.20) 78%, #000000 100%);"></div>
+    <div data-r="left-shade" style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(0,0,0,0.54) 0%, rgba(0,0,0,0.12) 46%, rgba(0,0,0,0) 100%);"></div>
+    <div style="position:absolute; left:0; right:0; bottom:0; height:22%; background:linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.05) 70%, #000000 100%);"></div>
+    <div style="position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 60% 42% at 22% 80%, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.5) 45%, rgba(0,0,0,0) 100%);"></div>
+    <div data-r="mob-shade" style="display:none; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse 65% 18% at 25% 52%, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%), radial-gradient(ellipse 70% 38% at 85% 72%, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%);"></div>
     <div data-r="pad" style="position:relative; width:100%; max-width:1200px; margin:0 auto; padding:0 28px 16vh; display:flex; flex-direction:column; align-items:flex-start; text-align:left;">
-      <div data-r="hw-eyebrow" style="display:inline-flex; align-items:center; gap:10px; padding:7px 14px; border-radius:999px; background:rgba(255,255,255,0.82); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); font-family:'JetBrains Mono',ui-monospace,monospace; font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#0A1020;">
-        <span style="width:26px; height:1px; background:rgba(10,16,32,0.55);"></span>The hardware
+      <div data-r="hw-eyebrow" style="display:inline-flex; align-items:center; gap:10px; padding:7px 14px; border-radius:999px; background:rgba(255,255,255,0.82); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); font-family:'JetBrains Mono',ui-monospace,monospace; font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#0A0A0A;">
+        <span style="width:26px; height:1px; background:rgba(10,10,10,0.55);"></span>The hardware
       </div>
       <h1 style="margin:20px 0 0; font-family:'Archivo Black',sans-serif; font-size:clamp(46px,8vw,120px); line-height:0.84; letter-spacing:-0.045em; text-transform:uppercase;">
         Every<br/>millisecond,<br/><span style="color:#3B6EF2;">measured.</span>
@@ -104,16 +104,16 @@
           </p>
 
           <div data-r="collage" style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:36px;">
-            <div data-r="cg" style="position:relative; width:100%; aspect-ratio:1/1; border-radius:18px; overflow:hidden; background:#05080F;">
+            <div data-r="cg" style="position:relative; width:100%; aspect-ratio:1/1; border-radius:18px; overflow:hidden; background:#000000;">
               <img src="assets/collage-1.jpeg" alt="Sensor clipped, top view" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%; transform:scale(1);"/>
             </div>
-            <div data-r="cg" style="position:relative; width:100%; aspect-ratio:1/1; border-radius:18px; overflow:hidden; background:#05080F; margin-top:28px;">
+            <div data-r="cg" style="position:relative; width:100%; aspect-ratio:1/1; border-radius:18px; overflow:hidden; background:#000000; margin-top:28px;">
               <img src="assets/collage-2.jpeg" alt="Sensor mounted along the shaft" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:9% 44%; transform:scale(1);"/>
             </div>
-            <div data-r="cg" style="position:relative; width:100%; aspect-ratio:1/1; border-radius:18px; overflow:hidden; background:#05080F;">
+            <div data-r="cg" style="position:relative; width:100%; aspect-ratio:1/1; border-radius:18px; overflow:hidden; background:#000000;">
               <img src="assets/collage-3.jpeg" alt="Sensor beside the shaft on the line" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%; transform:scale(1);"/>
             </div>
-            <div data-r="cg" style="position:relative; width:100%; aspect-ratio:1/1; border-radius:18px; overflow:hidden; background:#05080F; margin-top:28px;">
+            <div data-r="cg" style="position:relative; width:100%; aspect-ratio:1/1; border-radius:18px; overflow:hidden; background:#000000; margin-top:28px;">
               <img src="assets/collage-4.jpeg" alt="Sensor held in a glove" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%; transform:scale(1);"/>
             </div>
           </div>
@@ -135,10 +135,10 @@
   </section>
 
   <section data-screen-label="sensor-methodology" data-r="sect" id="methodology" style="padding:104px 0; position:relative; overflow:hidden;">
-    <div style="position:absolute; left:-320px; bottom:-260px; width:820px; height:820px; border-radius:50%; pointer-events:none; background:radial-gradient(circle, rgba(59,110,242,0.16) 0%, rgba(59,110,242,0) 62%); filter:blur(20px);"></div>
+    <div style="position:absolute; left:-320px; bottom:-260px; width:820px; height:820px; border-radius:50%; pointer-events:none; background:radial-gradient(circle, rgba(59,110,242,0) 0%, rgba(59,110,242,0) 62%); filter:blur(20px);"></div>
     <div data-r="pad method-grid" style="position:relative; max-width:1200px; margin:0 auto; padding:0 28px; display:grid; grid-template-columns:minmax(0,0.8fr) minmax(0,1.2fr); gap:64px; align-items:start;">
       <div data-r="sticky" style="position:sticky; top:96px;">
-        <div class="fe-eyebrow">Measurement methodology</div>
+        <div class="fe-eyebrow" style="color:#3B6EF2;">Measurement methodology</div>
         <h2 style="margin:18px 0 0; font-size:clamp(34px,4.4vw,62px); line-height:1.04; letter-spacing:-0.035em; font-weight:700;">How the<br/>measurement<br/>actually works.</h2>
         <p style="margin:22px 0 0; max-width:40ch; font-size:17px; line-height:1.6; color:#8E97AC; text-wrap:pretty;">
           FaceoffEdge&trade; exists because the eye test isn't enough. Here's exactly how we get from the
@@ -148,8 +148,8 @@
 
       <div>
         <sc-for list="{{ method }}" as="m" hint-placeholder-count="4">
-          <div style="position:relative; padding:30px 30px 30px 34px; border-radius:22px; margin-bottom:16px; background:linear-gradient(165deg, rgba(26,34,56,0.75) 0%, rgba(10,16,32,0.85) 70%); border:1px solid rgba(120,150,220,0.16); overflow:hidden;">
-            <div style="position:absolute; right:18px; top:2px; font-family:'JetBrains Mono',ui-monospace,monospace; font-size:82px; font-weight:700; line-height:1; color:rgba(59,110,242,0.16); letter-spacing:-0.06em;">{{ m.n }}</div>
+          <div style="position:relative; padding:30px 30px 30px 34px; border-radius:22px; margin-bottom:16px; background:linear-gradient(165deg, rgba(24,24,24,0.75) 0%, rgba(10,10,10,0.85) 70%); border:1px solid rgba(120,150,220,0.16); overflow:hidden;">
+            <div style="position:absolute; right:18px; top:2px; font-family:'JetBrains Mono',ui-monospace,monospace; font-size:82px; font-weight:700; line-height:1; color:rgba(59,110,242,0.5); letter-spacing:-0.06em;">{{ m.n }}</div>
             <h3 style="position:relative; margin:0; max-width:22ch; font-size:23px; font-weight:700; letter-spacing:-0.025em;">{{ m.title }}</h3>
             <p style="position:relative; margin:12px 0 0; max-width:70ch; font-size:16px; line-height:1.65; color:#8E97AC; text-wrap:pretty;">{{ m.body }}</p>
           </div>
@@ -158,7 +158,7 @@
     </div>
   </section>
 
-  <section data-screen-label="sensor-cta" data-r="sect" style="background:#070A14; border-top:1px solid rgba(120,150,220,0.12); padding:88px 0;">
+  <section data-screen-label="sensor-cta" data-r="sect" style="background:#050505; border-top:1px solid rgba(120,150,220,0.12); padding:88px 0;">
     <div data-r="pad" style="max-width:1200px; margin:0 auto; padding:0 28px; display:flex; align-items:center; justify-content:space-between; gap:40px; flex-wrap:wrap;">
       <h2 style="margin:0; max-width:16ch; font-size:clamp(31px,3.7vw,53px); line-height:1.04; letter-spacing:-0.035em; font-weight:700;">Stop guessing.<br/>Get your edge.</h2>
       <div style="display:flex; flex-wrap:wrap; gap:12px;">

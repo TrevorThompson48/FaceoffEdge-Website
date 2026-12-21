@@ -41,6 +41,8 @@ Anything left out is listed below.
 - `assets/how-step2-v2.jpeg`
 - `assets/logo.png`
 - `assets/preorder-hero-v3.jpeg`
+- `assets/reaction-graph.webp`
+- `assets/rep-charts.webp`
 - `assets/screens/home-hero-v2.png`
 - `assets/screens/v2-home.png`
 - `assets/screens/v2-live-session.png`
