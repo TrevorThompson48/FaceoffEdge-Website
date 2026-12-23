@@ -32,7 +32,7 @@ body{background:#eceef3}
 
 /* Text */
 .sub,.cta{font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif}
-h1{font:400 min(10.4svh,(100vw - 2*var(--side))/12.6)/1.02 "Archivo Black","Arial Black",Arial,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+h1{font:400 min(10.4svh,(100vw - 2*var(--side))/14.6)/1.02 "Archivo Black","Arial Black",Arial,sans-serif;letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap}
 h1 span{display:inline-block}
 .sub{max-width:30em;margin-top:clamp(12px,2.4svh,28px);font-size:clamp(1rem,2.2svh,1.25rem);line-height:1.42;letter-spacing:-.005em;color:var(--mute);text-wrap:balance}
 
@@ -96,7 +96,7 @@ h1 span{display:inline-block}
 /* Phones and other tall screens: the headline stacks, no pale word, the Clip a little larger than the screen on phones */
 @media(max-aspect-ratio:7/6){
 .big{display:none}
-h1{font-size:min(13.4vw,7.6svh)}
+h1{font-size:min(12vw,7.6svh)}
 h1 span{display:block}
 .sub{font-size:clamp(1rem,2svh,1.25rem)}
 .cta{min-height:56px}
@@ -105,8 +105,8 @@ h1 span{display:block}
 @media(max-width:760px){.big{display:none}.links{display:none}.logo img{height:24px}.menu{width:auto;left:calc(-1*var(--side));right:calc(-1*var(--side))}.menu a{padding:17px var(--side);font-size:16px}}
 @media(max-width:760px),(max-height:500px){.hero{--bar:64px}}
 /* Short screens: tighter */
-@media(max-height:600px) and (max-aspect-ratio:7/6){.shot{min-height:96px;margin-top:20px}h1{font-size:min(12.5vw,6.4svh)}}
-@media(max-height:500px){.shot{min-height:80px;margin-top:16px}h1{font-size:min(10svh,(100vw - 2*var(--side))/12.6)}.sub{max-width:none;font-size:.9375rem}}
+@media(max-height:600px) and (max-aspect-ratio:7/6){.shot{min-height:96px;margin-top:20px}h1{font-size:min(11.6vw,6.4svh)}}
+@media(max-height:500px){.shot{min-height:80px;margin-top:16px}h1{font-size:min(10svh,(100vw - 2*var(--side))/14.6)}.sub{max-width:none;font-size:.9375rem}}
 
 /* Scroll story (intro.js). Only when motion is allowed: the head script sets .fx.
    The first screen holds while How it works slides up over it like a sheet: the words lift away, the Clip grows toward you, the screen dims */
