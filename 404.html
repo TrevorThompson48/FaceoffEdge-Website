@@ -16,6 +16,7 @@
 <script>document.documentElement.classList.add("js");if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("pre","fx");setTimeout(function(){document.documentElement.classList.remove("pre")},3000)}</script>
 <style>
 @font-face{font-family:"Instrument Sans";src:url(font/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Archivo Black";src:url(font/archivo-black.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Inter Tight";src:url(font/inter-tight.woff2) format("woff2");font-weight:100 900;font-display:swap}
 *{box-sizing:border-box;margin:0}
 ::selection{background:#12161f;color:#eceef3}
@@ -31,7 +32,7 @@ body{background:#eceef3}
 
 /* Text */
 .sub,.cta{font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif}
-h1{font:400 min(11.6svh,(100vw - 2*var(--side))/10)/1.02 "Instrument Sans","Helvetica Neue",Arial,sans-serif;letter-spacing:-.035em;white-space:nowrap}
+h1{font:400 min(10.4svh,(100vw - 2*var(--side))/12.6)/1.02 "Archivo Black","Arial Black",Arial,sans-serif;letter-spacing:-.02em;white-space:nowrap}
 h1 span{display:inline-block}
 .sub{max-width:30em;margin-top:clamp(12px,2.4svh,28px);font-size:clamp(1rem,2.2svh,1.25rem);line-height:1.42;letter-spacing:-.005em;color:var(--mute);text-wrap:balance}
 
@@ -105,7 +106,7 @@ h1 span{display:block}
 @media(max-width:760px),(max-height:500px){.hero{--bar:64px}}
 /* Short screens: tighter */
 @media(max-height:600px) and (max-aspect-ratio:7/6){.shot{min-height:96px;margin-top:20px}h1{font-size:min(12.5vw,6.4svh)}}
-@media(max-height:500px){.shot{min-height:80px;margin-top:16px}h1{font-size:min(10svh,(100vw - 2*var(--side))/10)}.sub{max-width:none;font-size:.9375rem}}
+@media(max-height:500px){.shot{min-height:80px;margin-top:16px}h1{font-size:min(10svh,(100vw - 2*var(--side))/12.6)}.sub{max-width:none;font-size:.9375rem}}
 
 /* Scroll story (intro.js). Only when motion is allowed: the head script sets .fx.
    The first screen holds while How it works slides up over it like a sheet: the words lift away, the Clip grows toward you, the screen dims */
