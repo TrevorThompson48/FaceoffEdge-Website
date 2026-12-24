@@ -284,7 +284,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .colors-pre .colors h2{filter:blur(8px);opacity:.3;transform:translateY(16px)}
 .colors-pre .colors-row img{filter:blur(14px);opacity:.3;transform:translateY(48px) scale(.96)}
 .colors-row img{display:block;flex:var(--w) 1 0;min-width:0;height:auto}
-@media(max-width:760px){.colors-row{display:grid;grid-template-columns:1fr 1fr;gap:32px 20px;place-items:center}.colors-row img{width:calc(var(--w)/1010*100%)}}
+@media(max-width:760px){.colors-row{gap:24px;margin-inline:calc(-1*var(--side));padding:0 var(--side);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--side);scrollbar-width:none}.colors-row::-webkit-scrollbar{display:none}.colors-row img{flex:none;width:calc(var(--w) * .075vw);scroll-snap-align:start}} /* phones: one row that swipes sideways, like the app screens */
+@media(max-width:760px){.fx .colors-row{scroll-snap-type:none}} /* the row also moves by itself as the page scrolls (script at the end) */
 @media(max-width:760px){.how .steps{grid-template-columns:1fr;width:min(100%,560px)}}
 </style>
 </head><body>
@@ -372,6 +373,27 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { set(false); button.focus(); } });
   document.addEventListener('pointerdown', e => { if (!e.target.closest('.menu, .toggle')) set(false); });
+}
+</script>
+<script>
+/* Phones: the Black or white photos move sideways as the page scrolls down. A sideways swipe takes over until the row leaves the screen */
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const row = document.querySelector('.colors-row');
+  let own = false, x = 0, y = 0, queued = false;
+  const move = () => {
+    queued = false;
+    const max = row.scrollWidth - row.clientWidth, r = row.getBoundingClientRect(), h = innerHeight;
+    if (r.bottom < 0 || r.top > h) own = false;
+    if (own || max < 2) return;
+    const from = h * .8, to = h * .12; // starts once the row is well on screen, ends just before it leaves
+    row.scrollLeft = max * Math.min(1, Math.max(0, (from - r.top) / (from - to)));
+  };
+  const ask = () => { if (!queued) { queued = true; requestAnimationFrame(move); } };
+  addEventListener('scroll', ask, { passive: true });
+  addEventListener('resize', ask);
+  row.addEventListener('touchstart', e => { x = e.touches[0].clientX; y = e.touches[0].clientY; }, { passive: true });
+  row.addEventListener('touchmove', e => { const dx = Math.abs(e.touches[0].clientX - x), dy = Math.abs(e.touches[0].clientY - y); if (dx > 8 && dx > dy) own = true; }, { passive: true });
+  ask();
 }
 </script>
 <script src="intro.js" defer></script>
