@@ -1,227 +1,142 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FaceoffEdge patent notice</title>
-<meta name="description" content="The virtual patent marking page for FaceoffEdge products.">
-<meta name="theme-color" content="#eceef3">
-<link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192.png">
-<link rel="icon" type="image/png" sizes="48x48" href="../img/favicon-48.png">
-<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<meta property="og:type" content="website"><meta property="og:site_name" content="FaceoffEdge">
-<meta property="og:title" content="FaceoffEdge patent notice"><meta property="og:description" content="The virtual patent marking page for FaceoffEdge products.">
-<meta property="og:image" content="https://faceoffedge.com/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<script>document.documentElement.classList.add("js");if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("pre");setTimeout(function(){document.documentElement.classList.remove("pre")},3000)}</script>
+<html>
+<head><script src="../_runtime/open-from-disk.js" data-key="380a1582-9e0d-4b77-8813-047c3b45124c"></script>
+<meta charset="utf-8">
+<title>FaceoffEdge Patents</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="../support.js"></script>
+<script src="../fe-v2.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Archivo+Black&display=swap" rel="stylesheet"/>
 <style>
-::selection{background:#12161f;color:#eceef3}
-@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.4s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}.top{view-transition-name:top}} /* pages cross-fade into each other; the top bar stays put */
-@font-face{font-family:"Instrument Sans";src:url(../font/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
-@font-face{font-family:"Inter Tight";src:url(../font/inter-tight.woff2) format("woff2");font-weight:100 900;font-display:swap}
-*{box-sizing:border-box;margin:0}
-:root{--side:max(24px,4vw);--ink:#12161f;--mute:#5c6478;--body:#363d4d;--rule:rgba(18,22,31,.14);--pad:clamp(104px,11vw,160px);--ease:cubic-bezier(.2,.8,.2,1)}
-body{background:#eceef3;color:var(--ink);font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif}
-img{display:block;max-width:100%;height:auto}
-section,.foot{position:relative;z-index:0;isolation:isolate}
-.grain::after,.foot::after{content:"";position:absolute;z-index:-1;inset:0;opacity:.16;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .04 0 0 0 0 .06 0 0 0 0 .13 0 0 0 1.6 -.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/220px 220px;pointer-events:none}
-/* type: same three sizes as the homepage */
-h1{font:400 clamp(44px,6vw,96px)/1 "Instrument Sans","Helvetica Neue",Arial,sans-serif;letter-spacing:-.035em}
-h1 span,.h2 span{display:block}
-.h2{font:400 clamp(36px,4.4vw,60px)/1.02 "Instrument Sans","Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em}
-.eye{margin-bottom:18px;font:500 .75rem/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.lede{max-width:40ch;margin-top:clamp(16px,2.4svh,28px);font:300 clamp(1rem,1.25vw,1.2rem)/1.45 "Inter Tight",sans-serif;letter-spacing:-.005em;color:var(--mute);text-wrap:pretty}
-.closer{margin-top:14px;font:300 13px/1.4 "Inter Tight",sans-serif;color:var(--mute)}
-/* the homepage's button: one solid square block, light label, thin arrow */
-.cta{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding:0 32px;background:var(--ink);color:#fff;font:300 16px/1 "Inter Tight",sans-serif;letter-spacing:.005em;text-decoration:none;transition:background-color .2s ease-out,transform .35s var(--ease)}
-.cta svg,.tlink svg{transition:transform .35s var(--ease)}
-.cta:hover{background:#245bd6}.cta:hover svg,.tlink:hover svg{transform:translateX(3px)}
-.cta:active{transform:scale(.97);transition-duration:.1s}
-.cta{translate:var(--mx,0px) calc(var(--my,0px) + var(--sy,0px))} /* the button leans toward the mouse (--mx/--my, set by the page script) */
-.readbar{position:fixed;top:0;left:0;right:0;z-index:60;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:0 50%;pointer-events:none} /* a reading-progress hairline at the top, Help and Legal only */
-.cta:focus-visible,.tlink:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.act{margin-top:clamp(24px,3.6svh,40px)}
-/* top bar, as on the homepage; the page you're on gets a dot */
-.top{position:absolute;z-index:3;inset:0 var(--side) auto;height:88px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;font:500 13px/1 "Instrument Sans","Helvetica Neue",Arial,sans-serif;letter-spacing:.03em;text-align:left}
-.top a{color:inherit;text-decoration:none}
-.top :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.logo{justify-self:start;display:flex;align-items:center;min-height:48px}.logo img{display:block;width:auto;height:28px}
-.links{display:flex;gap:48px}.links a{position:relative;padding:17px 12px}
-.links a[aria-current]::after{content:"";position:absolute;left:50%;bottom:6px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:currentColor}
-.links a,.menu a{transition:opacity .2s ease-out}.links a:hover,.menu a:hover{opacity:.55}.links a:active,.menu a:active,.toggle:active{opacity:.35;transition-duration:0s}
-.links{position:relative;z-index:0}.glide{position:absolute;left:0;top:0;z-index:-1;background:rgba(18,22,31,.06);opacity:0;pointer-events:none;transition:transform .4s cubic-bezier(.2,.8,.2,1),width .4s cubic-bezier(.2,.8,.2,1),opacity .25s ease-out}.has-glide a:hover{opacity:1} /* one soft box glides between the links on hover */
-.toggle{grid-column:3;justify-self:end;display:grid;align-content:center;gap:6px;width:48px;height:48px;margin-right:-12px;padding:0 12px;border:0;background:none;cursor:pointer}
-.toggle i{height:2px;background:var(--ink);transition:transform .2s ease-out,opacity .2s ease-out}
-[aria-expanded=true] i:nth-child(1){transform:translateY(8px) rotate(45deg)}[aria-expanded=true] i:nth-child(2){opacity:0}[aria-expanded=true] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
-.menu{position:absolute;top:100%;right:0;width:240px;padding:12px 0;background:rgba(244,245,248,.72);-webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);box-shadow:0 18px 40px -12px rgba(36,42,58,.28);transform-origin:100% 0;transition:opacity .2s ease-out,transform .35s var(--ease),visibility 0s}
-.menu[hidden]{display:block;visibility:hidden;opacity:0;transform:translateY(-8px) scale(.96);transition:opacity .16s ease-out,transform .2s ease-out,visibility 0s .2s}
-.menu a{display:block;padding:17px 24px}
-@media(max-width:760px){.links{display:none}.top{height:64px}.logo img{height:24px}.menu{width:auto;left:calc(-1*var(--side));right:calc(-1*var(--side))}.menu a{padding:17px var(--side);font-size:16px}}
-/* phones: soft shadows that fall down */
-.ph img,img.ph{filter:drop-shadow(0 22px 26px rgba(18,24,40,.18)) drop-shadow(0 3px 5px rgba(18,24,40,.10))}
-/* the pale giant word, like FACEOFF, CLAMP and REPS on the homepage */
-.pale{position:absolute;z-index:-1;margin:0;font:600 min(26vw,460px)/.8 "Instrument Sans",sans-serif;letter-spacing:-.06em;color:#d6dae4;white-space:nowrap;pointer-events:none;-webkit-mask:linear-gradient(#000 25%,transparent 92%);mask:linear-gradient(#000 25%,transparent 92%)}
-
-/* One rep, drawn to scale (0–400 ms): the live App page's example rep. Reaction 279 + clamp 97 = total 376 */
-.rep{--rn:clamp(22px,2.2vw,30px);width:100%;margin:0}
-.r-line{position:relative;height:calc(var(--rn) + 44px)}
-.r-base,.r-react,.r-clamp{position:absolute;bottom:0;left:0;height:1px}
-.r-base{right:0;background:var(--rule)}
-.r-react{width:69.75%;background:var(--ink)}
-.r-clamp{left:69.75%;width:24.25%;height:3px;bottom:-1px;background:var(--ink)}
-.r-pt{position:absolute;bottom:0;left:calc(var(--x)*1%);padding-bottom:16px;white-space:nowrap;text-align:right;transform:translateX(-100%)}
-.r-pt::after{content:"";position:absolute;right:-4px;bottom:-4px;width:9px;height:9px;border-radius:50%;background:var(--ink)}
-.r-start{left:0;text-align:left;transform:none}.r-start::after{right:auto;left:-4px;background:#eceef3;box-shadow:inset 0 0 0 1px var(--ink)}
-.r-pt small,.r-mid small{display:block;margin-bottom:8px;font:500 11px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.r-pt b{font:400 var(--rn)/1 "Instrument Sans",sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.r-pt em{margin-left:.12em;font:300 .5em "Inter Tight",sans-serif;letter-spacing:0;font-style:normal;color:var(--mute)}
-.r-mid{position:absolute;top:calc(100% + 14px);left:69.75%;width:24.25%;text-align:center;font:400 13px/1 "Inter Tight",sans-serif;white-space:nowrap}
-.r-mid small{display:inline;margin:0 6px 0 0}
-.r-ticks{display:flex;justify-content:space-between;margin-top:46px;font:400 11px/1 "Inter Tight",sans-serif;color:var(--mute);font-variant-numeric:tabular-nums}
-.rep figcaption{margin-top:14px;font:300 13px/1.4 "Inter Tight",sans-serif;color:var(--mute)}
-
-/* screens with captions */
-.s-cap{margin-top:22px;font:300 14px/1.5 "Inter Tight",sans-serif;color:var(--body);text-wrap:pretty}
-.s-cap b{display:block;margin:6px 0 6px;font:400 clamp(19px,1.5vw,22px)/1.15 "Instrument Sans",sans-serif;letter-spacing:-.015em;color:var(--ink)}
-.s-n{font:500 11px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-@media(hover:hover){.lift img{transition:transform .45s var(--ease)}.lift li:hover img{transform:translateY(-8px)}}
-
-/* closing */
-.end{display:grid;justify-items:center;text-align:center;padding:var(--pad) var(--side);background:#eceef3;overflow:hidden}
-.end .h2 span{text-wrap:balance}
-.end-clip{width:clamp(280px,34vw,520px);margin:clamp(24px,3vw,40px) 0 clamp(8px,1vw,16px)}
-.end-act{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 36px}
-.tlink{display:inline-flex;align-items:center;gap:12px;min-height:48px;color:var(--ink);font:400 16px/1 "Inter Tight",sans-serif;text-decoration:none}
-@media(max-width:760px){.end-act{flex-direction:column;align-items:stretch;width:100%}.end-act .tlink{justify-content:center}.act .cta{display:flex}}
-
-/* Entrance opening values (the head script adds .pre, not for reduced motion, for 3s at most); app-intro.js plays them */
-.pre .hero [data-in]{filter:blur(8px);opacity:.3;transform:translateY(16px)}
-.pre .hero [data-in=phone],.pre .hero [data-in=wall]{filter:blur(12px);opacity:.25;transform:translateY(48px)}
-.pre .hero .r-react,.pre .hero .r-clamp{clip-path:inset(-2px 100% -2px 0)}.pre .hero .r-pt,.pre .hero .r-mid{opacity:0}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media(prefers-reduced-motion:reduce){.toggle i,.cta,.cta svg,.tlink svg{transition:none}.cta:active,.cta:hover svg,.menu[hidden]{transform:none}.lift li:hover img{transform:none}}
-@media(prefers-reduced-transparency:reduce){.menu{background:#f4f5f8;-webkit-backdrop-filter:none;backdrop-filter:none}}
-
-h1{font-size:clamp(40px,5vw,80px)}
-.hero{padding:calc(88px + clamp(40px,9svh,120px)) var(--side) clamp(64px,9svh,112px);overflow:hidden}
-.sec{padding:var(--pad) var(--side);scroll-margin-top:0}
-.alt{background:#f4f5f8}
-.jump{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:clamp(32px,5svh,56px);font:400 15px/1 "Inter Tight",sans-serif}
-.jump a{display:inline-flex;align-items:baseline;gap:8px;min-height:44px;align-items:center;color:var(--ink);text-decoration:none;transition:opacity .2s}
-.jump a span{font:500 11px/1 "Inter Tight",sans-serif;letter-spacing:.08em;color:var(--mute)}
-@media(hover:hover){.jump a:hover{opacity:.55}}
-.jump a:focus-visible,.idx a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-/* chapter layout: number and heading left, content right, like the homepage questions */
-.chap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
-.chap-h .num,.num{display:block;margin-bottom:18px;font:500 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;color:var(--mute)}
-.chap-h .lede{margin-top:20px}
-.stick{position:sticky;top:clamp(32px,6svh,64px)}
-@media(max-width:860px){.chap{grid-template-columns:1fr}.stick{position:static}}
-/* rows with hairlines */
-.rows{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
-.rows>li,.rows>div{padding:clamp(24px,2.6vw,34px) 0;border-bottom:1px solid var(--rule)}
-.r-t{font:400 clamp(20px,1.7vw,24px)/1.2 "Instrument Sans",sans-serif;letter-spacing:-.015em}
-.r-d{max-width:60ch;margin-top:10px;font:300 16px/1.55 "Inter Tight",sans-serif;color:var(--body);text-wrap:pretty}
-.r-d+.tlink,.ans+.tlink{margin-top:6px}
-.tlink{font-size:15px}
-/* setup media */
-.photo{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}.photo.cut{object-fit:contain;filter:drop-shadow(0 18px 22px rgba(18,22,31,.16))} /* 3D renders, cut out, with a soft shadow */
-.vphone{position:relative;width:100%;max-width:300px}
-.vphone .vframe{display:block;width:100%;height:auto;filter:drop-shadow(0 22px 26px rgba(18,24,40,.18)) drop-shadow(0 3px 5px rgba(18,24,40,.10))}
-.vphone video{position:absolute;left:4.963%;top:2.246%;width:90.074%;height:95.508%;object-fit:cover;border-radius:9.9%/4.55%;background:#000;cursor:pointer}
-.vphone .island{position:absolute;left:50%;top:3.5%;width:28.9%;aspect-ratio:126/37;translate:-50% 0;border-radius:99px;background:#000;pointer-events:none}
-.s-num{display:block;font:400 2.5rem/1 "Instrument Sans",sans-serif;letter-spacing:-.04em}
-.s-t{margin-top:14px;font:400 clamp(22px,2vw,28px)/1.12 "Instrument Sans",sans-serif;letter-spacing:-.02em}
-.s-d{max-width:46ch;margin-top:10px;font:300 16px/1.55 "Inter Tight",sans-serif;color:var(--body);text-wrap:pretty}
-.docs{display:flex;flex-wrap:wrap;gap:4px 32px;margin-top:clamp(40px,5vw,64px)}
-/* questions */
-.q-group+.q-group{margin-top:clamp(48px,5vw,72px)}
-.q-h{margin-bottom:14px;font:500 12px/1 "Inter Tight",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-details.qa{border-bottom:1px solid var(--rule)}.q-h+details.qa{border-top:1px solid var(--rule)}
-.qa summary{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:48px;padding:22px 0;list-style:none;cursor:pointer;font:400 clamp(18px,1.5vw,21px)/1.3 "Instrument Sans",sans-serif;letter-spacing:-.01em}
-.qa summary::-webkit-details-marker{display:none}
-.qa summary i{position:relative;flex:none;width:14px;height:14px}
-.qa summary i::before,.qa summary i::after{content:"";position:absolute;left:0;top:50%;width:14px;height:1px;background:currentColor;transition:transform .25s var(--ease)}
-.qa summary i::after{transform:rotate(90deg)}.qa[open] summary i::after{transform:rotate(0)}
-.qa summary:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
-@media(hover:hover){.qa summary:hover i{opacity:.55}}
-.ans{max-width:60ch;margin-top:-6px;padding-right:40px;overflow:hidden;font:300 16px/1.55 "Inter Tight",sans-serif;color:var(--body)}
-.ans::after{content:"";display:block;height:24px}
-.ans ol{margin:10px 0 0;padding-left:20px}.ans li+li{margin-top:6px}
-/* specs */
-.spec{margin:0;border-top:1px solid var(--rule)}
-.spec div{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:24px;padding:16px 0;border-bottom:1px solid var(--rule);font:400 15px/1.45 "Inter Tight",sans-serif}
-.spec dt{color:var(--mute)}.spec dd{margin:0;color:var(--ink)}
-.spec-clip{display:block;width:min(100%,560px);height:auto;margin:0 0 clamp(24px,3vw,40px) -3%}
-/* contact form: one column, fewest fields */
-.form{display:grid;gap:18px;max-width:560px}
-.form label{display:grid;gap:8px;font:500 12px/1 "Inter Tight",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.form input,.form textarea{width:100%;padding:14px 0;border:0;border-bottom:1px solid rgba(18,22,31,.35);border-radius:0;background:transparent;font:300 17px/1.4 "Inter Tight",sans-serif;letter-spacing:0;text-transform:none;color:var(--ink);resize:vertical;transition:border-color .2s}
-.form input:focus,.form textarea:focus{outline:0;border-bottom-color:var(--ink);box-shadow:0 1px 0 var(--ink)}
-.form .cta{justify-self:start;margin-top:10px;border:0;cursor:pointer}.form .cta:disabled{opacity:.6;cursor:default}
-.form .hp{position:absolute;left:-9999px}
-.form .closer a{color:inherit}
-.mail{display:inline-block;margin-top:18px;font:400 clamp(20px,1.8vw,26px)/1.2 "Instrument Sans",sans-serif;letter-spacing:-.015em;color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
-.mail:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-@media(max-width:760px){.form .cta{justify-self:stretch}}
-@media(prefers-reduced-motion:reduce){.qa summary i::before,.qa summary i::after{transition:none}}
-.big{font-size:clamp(18px,1.5vw,21px)}.big a{color:var(--ink)}
-.foot{overflow:hidden;padding:0 var(--side);background:#eceef3;color:var(--ink)}
-.foot :where(a){color:inherit;text-decoration:none;transition:color .2s ease-out}
-.f-top{position:relative;padding-top:clamp(72px,8vw,112px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px}
-.f-rule{position:absolute;left:0;right:0;top:0;height:1px;background:rgba(18,22,31,.14);transform-origin:0 50%}
-.f-logo img{display:block;height:36px;width:auto}
-.f-brand p{margin:28px 0 10px;max-width:24ch;font:400 clamp(22px,2.2vw,30px)/1.2 "Instrument Sans",sans-serif;letter-spacing:-.015em;color:var(--ink)}
-.f-mail{display:inline-block;padding:6px 0;font:400 15px/1.4 "Inter Tight",sans-serif;color:#454c5e}
-.f-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.f-cols h2{margin:0 0 14px;font:500 12px/1 "Inter Tight",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#454c5e}
-.f-cols a{display:block;padding:7px 0;font:400 15px/1.4 "Inter Tight",sans-serif;color:var(--ink)}
-.f-base{display:flex;align-items:center;justify-content:space-between;gap:32px;margin-top:clamp(64px,7vw,104px);padding-top:24px;border-top:1px solid rgba(18,22,31,.14)}
-.f-base p{margin:0;max-width:78ch;font:400 12px/1.55 "Inter Tight",sans-serif;color:#454c5e}
-.f-social{display:flex;gap:4px;margin-right:-11px}
-.f-social a{display:grid;place-items:center;width:44px;height:44px;color:#454c5e}
-.foot a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-@media(hover:hover){.f-mail:hover,.f-social a:hover{opacity:.55}
-.f-cols a{width:fit-content;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;background-origin:content-box;background-clip:content-box;transition:background-size .35s cubic-bezier(.2,.8,.2,1)} /* a 1px underline draws in from the left on hover */
-@media(hover:hover){.f-cols a:hover{background-size:100% 1px}}}
-.f-word{margin:clamp(24px,3vw,48px) 0 0;font:500 min((100vw - 2*var(--side))/5.3,300px)/.78 "Instrument Sans",sans-serif;letter-spacing:-.055em;white-space:nowrap;text-align:center;margin-bottom:-.12em;pointer-events:none}
-.f-word span{display:inline-block;color:transparent;background:linear-gradient(180deg,rgba(18,22,31,.07),rgba(18,22,31,0) 88%);-webkit-background-clip:text;background-clip:text}
-@media(max-width:860px){.f-top{grid-template-columns:1fr;gap:56px}.f-base{flex-direction:column-reverse;align-items:flex-start;gap:16px}.f-social{margin:0 0 0 -11px}}
-@media(max-width:520px){.f-cols{grid-template-columns:1fr 1fr;row-gap:36px}.f-cols a{padding:10px 0}}
-</style><style>/* Matches the app mockups: blue, pill-shaped main buttons */
-.cta{background:#2f6bf0;border-radius:99px}.cta:hover{background:#245bd6}.cta:focus-visible{outline-color:#2f6bf0}
-.links .nav-buy{white-space:nowrap}
-@media(min-width:761px){.toggle,.menu{display:none}} /* the menu button only shows once the links no longer fit */</style>
-<style>.hero{min-height:0;padding-bottom:clamp(40px,5vw,72px)}</style>
-</head><body class="legal v1">
-<div class="readbar" aria-hidden="true"></div>
-<main>
-<section class="hero grain"><header class="top">
-<a class="logo" href="../index.html" aria-label="FaceoffEdge home"><img src="../img/logo-black.webp" width="400" height="231" alt=""></a>
-<nav class="links" aria-label="Main"><a href="../index.html">HOME</a><a href="../app.html">APP</a><a class="nav-buy" href="../index.html#buy">BUY NOW</a><a href="../help.html">HELP</a><a href="../legal.html">LEGAL</a></nav>
-<button class="toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
-<nav class="menu" id="menu" aria-label="Menu" hidden><a href="../index.html">HOME</a><a href="../app.html">APP</a><a class="nav-buy" href="../index.html#buy">BUY NOW</a><a href="../help.html">HELP</a><a href="../legal.html">LEGAL</a></nav>
-</header><p class="eye" data-in>Patents</p><h1><span data-in>Patent notice.</span></h1><p class="lede" data-in>Virtual patent marking for FaceoffEdge products.</p></section>
-<section class="sec grain" id="patents" aria-labelledby="patents-t"><div class="chap"><div class="chap-h stick"><h2 class="h2" id="patents-t" data-in>Patents and trademarks</h2><p class="lede" data-in>This page is the virtual patent marking for FaceoffEdge products, published in accordance with 35 U.S.C. § 287(a). It is updated as applications publish and patents issue.</p></div><div class="rows"><div data-in><p class="r-t">Patent pending</p><p class="r-d">FaceoffEdge products, including the FaceoffEdge Clip sensor and the FaceoffEdge mobile application, are protected by one or more pending patent applications in the United States and other jurisdictions. Application numbers will be listed here once the applications publish. Additional applications may be filed. Absence of a specific product or feature from this page does not mean it is unprotected.</p><a class="tlink" href="https://faceoffedge.com/assets/FaceoffEdge-Patent-Notice.pdf" target="_blank" rel="noopener">Full patent notice (PDF) <svg width="20" height="10" viewBox="0 0 20 10" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M0 5h19M14.5 .5 19 5l-4.5 4.5"/></svg></a></div><div data-in><p class="r-t">FaceoffEdge Clip</p><p class="r-d">Stick-mounted sensor hardware and its mounting system. U.S. and international applications pending.</p></div><div data-in><p class="r-t">FaceoffEdge app</p><p class="r-d">Methods for detecting, measuring, and scoring faceoff events from stick-mounted motion data. U.S. applications pending.</p></div><div data-in><p class="r-t">Trademarks</p><p class="r-d">FaceoffEdge, FaceoffEdge Clip, Faceoff Training Instrumented, Get Your EDGE, and the FaceoffEdge logo are trademarks of T & R Technologies, LLC.</p></div></div></div></section>
-</main>
-<footer class="foot">
-<div class="f-top"><i class="f-rule" aria-hidden="true"></i>
-<div class="f-brand"><a class="f-logo" href="../index.html" aria-label="FaceoffEdge home"><img src="../img/logo-black.webp" width="400" height="231" alt="" loading="lazy" decoding="async"></a><p>Built by faceoff specialists, for faceoff specialists.</p><a class="f-mail" href="mailto:hello@faceoffedge.com">hello@faceoffedge.com</a></div>
-<nav class="f-cols" aria-label="Footer">
-<div><h2>Explore</h2><a href="../index.html">Home</a><a href="../app.html">The app</a><a href="../landing/index.html">Why the Clip</a><a href="../help.html">Help</a></div>
-<div><h2>Get it</h2><a href="../index.html#buy">Buy the Clip</a><a href="https://apps.apple.com/us/app/faceoffedge/id6770716883" target="_blank" rel="noopener">Download for iPhone</a><a href="../help.html#setup">Setup guide</a></div>
-<div><h2>Company</h2><a href="../help.html#contact">Contact us</a><a href="../legal.html">Patents</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of use</a></div>
-</nav>
-</div>
-<div class="f-base"><p>© 2026 T &amp; R Technologies, LLC. All rights reserved. FaceoffEdge, FaceoffEdge Clip, Faceoff Training Instrumented, Get Your EDGE, and the FaceoffEdge logo are trademarks of T &amp; R Technologies, LLC.</p>
-<div class="f-social"><a href="https://www.instagram.com/faceoffedge" target="_blank" rel="noopener" aria-label="FaceoffEdge on Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.youtube.com/channel/UCmw1U1eLQ_W5Q6YO7ce5nGw" target="_blank" rel="noopener" aria-label="FaceoffEdge on YouTube"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61590442025001" target="_blank" rel="noopener" aria-label="FaceoffEdge on Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></div></div>
-<p class="f-word" aria-hidden="true"><span>F</span><span>a</span><span>c</span><span>e</span><span>o</span><span>f</span><span>f</span><span>E</span><span>d</span><span>g</span><span>e</span></p>
-</footer>
+  html, body { margin:0; padding:0; background:#000000; color:#F2F4F8; -webkit-font-smoothing:antialiased; }
+  * { box-sizing:border-box; }
+  a { color:#3B6EF2; text-decoration:none; }
+  a:hover { color:#7FA0FF; }
+  @media (max-width: 980px) {
+    [data-r~="hero-split"] { grid-template-columns:1fr !important; gap:28px !important; }
+    [data-r~="two"] { grid-template-columns:1fr !important; gap:36px !important; }
+  }
+  @media (max-width: 720px) {
+    [data-r~="pad"] { padding-left:20px !important; padding-right:20px !important; }
+    [data-r~="sect"] { padding-top:56px !important; padding-bottom:64px !important; }
+  }
+</style>
+<link rel="stylesheet" href="../fe-v2.css"/>
 <script>
-{
-  const button = document.querySelector('.toggle'), menu = document.getElementById('menu');
-  const set = open => { menu.hidden = !open; button.setAttribute('aria-expanded', open); };
-  button.addEventListener('click', () => set(menu.hidden));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { set(false); button.focus(); } });
-  document.addEventListener('pointerdown', e => { if (!e.target.closest('.menu, .toggle')) set(false); });
-}
+// Preview-only: the preview server does not resolve "app/" to "app/index.html".
+// On GitHub Pages the path has no .html extension, so this never runs.
+(function () {
+  if (window.__fePagesShim) return;
+  window.__fePagesShim = true;
+  if (!/\.html$/.test(location.pathname)) return;
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a || a.target === "_blank") return;
+    var href = a.getAttribute("href");
+    if (!href || /^(https?:|mailto:|tel:|#)/.test(href)) return;
+    var hash = "", h = href.indexOf("#");
+    if (h > -1) { hash = href.slice(h); href = href.slice(0, h); }
+    if (!href) return;
+    if (!/\/$/.test(href)) return;
+    e.preventDefault();
+    location.href = href + "index.html" + hash;
+  }, true);
+})();
 </script>
-<script src="../app-intro.js" defer></script>
-</body></html>
+</helmet>
+
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',system-ui,'Helvetica Neue',sans-serif; background:#000000; color:#F2F4F8; overflow-x:clip;">
+
+  <dc-import name="SiteNav" active="patents" hint-size="100%,56px"></dc-import>
+
+  <section data-screen-label="patents-hero" data-r="sect" style="position:relative; overflow:hidden; padding:88px 0 0;">
+    <div style="position:absolute; left:-180px; top:-260px; width:900px; height:900px; border-radius:50%; pointer-events:none; background:radial-gradient(circle, rgba(59,110,242,0) 0%, rgba(59,110,242,0) 62%); filter:blur(22px); -webkit-mask-image:linear-gradient(to bottom, #000 35%, transparent 62%); mask-image:linear-gradient(to bottom, #000 35%, transparent 62%);"></div>
+    <div data-r="pad hero-split" style="position:relative; max-width:1200px; margin:0 auto; padding:0 28px; display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr); gap:48px; align-items:end;">
+      <div>
+        <div class="fe-eyebrow">faceoffedge.com/patents</div>
+        <h1 style="margin:20px 0 0; font-family:'Archivo Black',sans-serif; font-size:clamp(52px,9vw,140px); line-height:0.82; letter-spacing:-0.05em; text-transform:uppercase;">Patent<br/><span style="color:#3B6EF2;">notice</span></h1>
+      </div>
+      <p style="margin:0 0 12px; max-width:42ch; font-size:19px; line-height:1.6; color:#C4CBDA; text-wrap:pretty;">
+        This page is the virtual patent marking for FaceoffEdge products, published in accordance with
+        35 U.S.C. &sect; 287(a). It is updated as applications publish and patents issue.
+      </p>
+    </div>
+  </section>
+
+  <section data-screen-label="patents-status" data-r="sect" style="padding:72px 0 0;">
+    <div data-r="pad" style="max-width:1200px; margin:0 auto; padding:0 28px;">
+      <div style="padding:44px; border-radius:30px; background:linear-gradient(165deg, rgba(24,24,24,0.92) 0%, rgba(10,10,10,0.94) 65%); border:1px solid rgba(120,150,220,0.18); box-shadow:0 50px 90px -50px rgba(0,0,0,0.95);">
+        <div style="display:inline-flex; align-items:center; gap:9px; padding:8px 16px; border-radius:999px; background:rgba(59,110,242,0.14); border:1px solid rgba(59,110,242,0.45); font-family:'JetBrains Mono',ui-monospace,monospace; font-size:12px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#7FA0FF;">
+          <span style="width:7px; height:7px; border-radius:50%; background:#3B6EF2; display:block;"></span>Patent pending
+        </div>
+        <h2 style="margin:26px 0 0; font-size:clamp(29px,3.3vw,46px); line-height:1.04; letter-spacing:-0.035em; max-width:22ch; font-weight:700;">One or more patent applications are pending</h2>
+        <p style="margin:20px 0 0; max-width:62ch; font-size:17px; line-height:1.7; color:#C4CBDA; text-wrap:pretty;">
+          FaceoffEdge products, including the FaceoffEdge Clip sensor and the FaceoffEdge mobile application,
+          are protected by one or more pending patent applications in the United States and other
+          jurisdictions. Application numbers will be listed here once the applications publish.
+        </p>
+        <p style="margin:20px 0 0; max-width:62ch; font-size:15px; line-height:1.7; color:#8E97AC; text-wrap:pretty;">
+          Additional applications may be filed. Absence of a specific product or feature from this page does
+          not mean it is unprotected.
+        </p>
+        <a href="../assets/FaceoffEdge-Patent-Notice.pdf" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:10px; margin-top:26px; padding:14px 22px; border-radius:999px; background:rgba(59,110,242,0.14); border:1px solid rgba(59,110,242,0.45); font-size:15px; font-weight:600; color:#7FA0FF;" style-hover="background:rgba(59,110,242,0.28);">Full patent notice (PDF) →</a>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="patents-scope" data-r="sect" style="padding:96px 0 0;">
+    <div data-r="pad" style="max-width:1200px; margin:0 auto; padding:0 28px;">
+      <div data-r="two" style="display:grid; grid-template-columns:minmax(0,0.72fr) minmax(0,1.28fr); gap:56px; align-items:start;">
+        <div>
+          <h2 style="margin:0; font-size:clamp(31px,3.5vw,51px); line-height:1.04; letter-spacing:-0.035em; font-weight:700;">Covered<br/>products</h2>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:0; border-top:1px solid rgba(120,150,220,0.16);">
+          <div style="padding:26px 0; border-bottom:1px solid rgba(120,150,220,0.16);">
+            <h3 style="margin:0; font-size:19px; font-weight:700; letter-spacing:-0.02em;">FaceoffEdge Clip</h3>
+            <p style="margin:10px 0 0; font-size:15px; line-height:1.7; color:#8E97AC; text-wrap:pretty;">
+              Stick-mounted sensor hardware and its mounting system. U.S. and international applications
+              pending.
+            </p>
+          </div>
+          <div style="padding:26px 0; border-bottom:1px solid rgba(120,150,220,0.16);">
+            <h3 style="margin:0; font-size:19px; font-weight:700; letter-spacing:-0.02em;">FaceoffEdge app</h3>
+            <p style="margin:10px 0 0; font-size:15px; line-height:1.7; color:#8E97AC; text-wrap:pretty;">
+              Methods for detecting, measuring, and scoring faceoff events from stick-mounted motion data.
+              U.S. applications pending.
+            </p>
+          </div>
+          <div style="padding:26px 0;">
+            <h3 style="margin:0; font-size:19px; font-weight:700; letter-spacing:-0.02em;">Trademarks</h3>
+            <p style="margin:10px 0 0; font-size:15px; line-height:1.7; color:#8E97AC; text-wrap:pretty;">
+              FaceoffEdge, FaceoffEdge Clip, Faceoff Training Instrumented, Get Your EDGE, and the FaceoffEdge
+              logo are trademarks of T &amp; R Technologies, LLC.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="patents-contact" data-r="sect" style="padding:96px 0 104px;">
+    <div data-r="pad" style="max-width:1200px; margin:0 auto; padding:0 28px;">
+      <div style="padding:40px 44px; border-radius:26px; border:1px solid rgba(120,150,220,0.18); background:rgba(255,255,255,0.02);">
+        <h3 style="margin:0; font-size:22px; font-weight:700; letter-spacing:-0.025em;">Intellectual property inquiries</h3>
+        <p style="margin:12px 0 0; max-width:52ch; font-size:16px; line-height:1.65; color:#8E97AC; text-wrap:pretty;">
+          Licensing questions, infringement reports, or requests for the current filing list.
+        </p>
+        <a href="mailto:legal@faceoffedge.com" style="display:inline-block; margin-top:16px; font-size:16px; font-weight:600;">legal@faceoffedge.com →</a>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,420px"></dc-import>
+</div>
+</x-dc>
+</body>
+</html>
