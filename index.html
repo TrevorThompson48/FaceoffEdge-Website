@@ -32,7 +32,7 @@ body{background:#eceef3}
 
 /* Text */
 .sub,.cta{font-family:"Inter Tight","Helvetica Neue",Arial,sans-serif}
-h1{font:400 min(10.4svh,(100vw - 2*var(--side))/14.6)/1.02 "Archivo Black","Arial Black",Arial,sans-serif;letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap}
+h1{font:400 min(10.4svh,(100vw - 2*var(--side))/14.6)/1.02 "Instrument Sans","Helvetica Neue",Arial,sans-serif;letter-spacing:-.035em;white-space:nowrap}
 h1 span{display:inline-block}
 .sub{max-width:30em;margin-top:clamp(12px,2.4svh,28px);font-size:clamp(1rem,2.2svh,1.25rem);line-height:1.42;letter-spacing:-.005em;color:var(--mute);text-wrap:balance}
 
@@ -285,7 +285,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .colors-pre .colors-row img{filter:blur(14px);opacity:.3;transform:translateY(48px) scale(.96)}
 .colors-row img{display:block;flex:var(--w) 1 0;min-width:0;height:auto}
 @media(max-width:760px){.colors-row{gap:24px;margin-inline:calc(-1*var(--side));padding:0 var(--side);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--side);scrollbar-width:none}.colors-row::-webkit-scrollbar{display:none}.colors-row img{flex:none;width:calc(var(--w) * .075vw);scroll-snap-align:start}} /* phones: one row that swipes sideways, like the app screens */
-@media(max-width:760px){.fx .colors-row{scroll-snap-type:none}} /* the row also moves by itself as the page scrolls (script at the end) */
+@media(max-width:760px){.fx .colors-row,.fx .phones{scroll-snap-type:none}} /* the row also moves by itself as the page scrolls (script at the end) */
 @media(max-width:760px){.how .steps{grid-template-columns:1fr;width:min(100%,560px)}}
 </style>
 </head><body>
@@ -376,9 +376,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 }
 </script>
 <script>
-/* Phones: the Black or white photos move sideways as the page scrolls down. A sideways swipe takes over until the row leaves the screen */
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const row = document.querySelector('.colors-row');
+/* Phones: the app screens and the Black or white photos move sideways as the page scrolls down. A sideways swipe takes over until that row leaves the screen */
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('.phones, .colors-row').forEach(row => {
   let own = false, x = 0, y = 0, queued = false;
   const move = () => {
     queued = false;
@@ -394,7 +393,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   row.addEventListener('touchstart', e => { x = e.touches[0].clientX; y = e.touches[0].clientY; }, { passive: true });
   row.addEventListener('touchmove', e => { const dx = Math.abs(e.touches[0].clientX - x), dy = Math.abs(e.touches[0].clientY - y); if (dx > 8 && dx > dy) own = true; }, { passive: true });
   ask();
-}
+});
 </script>
 <script src="intro.js" defer></script>
 </body></html>
